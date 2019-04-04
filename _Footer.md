@@ -1,1 +1,1 @@
-_The "Why We Cite" unit was intended as a 15-Minute Mini-Lesson for Dr. Bradshaw's ENGL 402 class. The contents of this repo, including the class syllabus and individual lessons, are protected by an [Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) License](https://creativecommons.org/licenses/by-nc/4.0/)._
+_The contents of this repo, including the class syllabus and individual lessons, are protected by an [Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) License](https://creativecommons.org/licenses/by-nc/4.0/)._
