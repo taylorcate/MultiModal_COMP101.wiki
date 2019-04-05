@@ -20,4 +20,40 @@ _When a source is cited correctly, it helps other scholars find that work and re
 **2. They protect the author's intellectual property! :lock_with_ink_pen:**  
 _All knowledge and intellectual property is covered by copyright laws that protect authors' work from being used in an unethical or misleading way. By citing correctly, we signal to the author that we respect their rights._
 
+# Citation Styles :womans_hat:
+### [MLA](https://style.mla.org/) - _Developed by the Modern Language Association and is used primarily in language arts, cultural studies, and other humanities disciplines._ 
+### [APA](https://www.apastyle.org/) - _Developed by the American Psychological Association and is used primarily in the social sciences._ 
+### [Chicago Style](https://www.chicagomanualofstyle.org/home.html) - _Comes from the **Chicago Manual of Style** and is used within history and the arts._
+### [AMA](http://www.amamanualofstyle.com/) - _Developed by the American Medical Association and is used when citing medical research._
+
 # Elements of a Good Citation :heavy_check_mark:
+> _As a class, take down the information listed below for two types of works._ :point_down:  
+
+**Sample Sources:**    
+["Games as Text, Games as Action: Video Games in the English Classroom" by Catherine Beavis](https://doi.org/10.1002/jaal.275)  
+[_White Teeth_ by Zadie Smith](https://www.penguinrandomhouse.com/books/169680/white-teeth-by-zadie-smith/)  
+- [ ] The Author[s] Name[s]
+- [ ] Title of the Work
+- [ ] Publication Title
+- [ ] Publication Year
+- [ ] Page Numbers
+
+**For Articles**
+- [ ] Volume Number
+- [ ] Issue Number
+- [ ] DOI (Digital Object Identifier) - _sometimes used_
+
+**For Books**
+- [ ] Title of Book 
+- [ ] Editor
+- [ ] Publisher/City
+
+|   |Author[s]|Title|Pub. Title|Editor|Publisher/City|Year|Vol./No.|Page #s|DOI|
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|MLA|   |   |   |   |   |   |   |   |   |
+|APA|   |   |   |   |   |   |   |   |   |
+|CMOS|   |   |   |   |   |   |   |   |   |
+
+# Citations Point to Knowledge Gained
+
+
