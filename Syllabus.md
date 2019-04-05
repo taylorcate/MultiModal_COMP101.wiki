@@ -1,5 +1,6 @@
 # MultiModal COMP 101
 **Loyola University Chicago, Fall Semester 2019**  
+**MM_COMP101: Section A - MWF 10:00-11:00 am; Crown Center, Rm. 114**  
 
 **Instructor:** Ms. Taylor-Cate Brown  
 **Email:** tbrown18@luc.edu  
