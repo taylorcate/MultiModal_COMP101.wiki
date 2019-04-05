@@ -10,7 +10,7 @@ They are teaching you about **Academic Integrity** - how members of an academic 
 
 # What Citations do for YOU - students writing for class
 **1. They protect you! :muscle:**  
-_When you cite a source correctly, you avoid committing **Plagiarism**. Depending on your school, the consequences for Plagiarism can be very grave and may result in a failing mark or even dismissal from the class. See your school's policies on Academic Misconduct for more detailed information._  
+_Citing sources correctly helps you avoid **Plagiarism**. Depending on your school, the consequences for Plagiarism can be very grave and may result in a failing mark or even dismissal from the class. See your school's policies on Academic Misconduct for more detailed information._  
 **2. They show you care about your sources! :mortar_board:**  
 _When you cite, you let your readers know you care about the work being published in your field. You cue the reader into the broader academic discourse surrounding your topic and this, in turn, reflects well on you as a member of that academic community._  
 
@@ -25,6 +25,14 @@ _All knowledge and intellectual property is covered by copyright laws that prote
 ### [APA](https://www.apastyle.org/) - _Developed by the American Psychological Association and is used primarily in the social sciences._ 
 ### [Chicago Style](https://www.chicagomanualofstyle.org/home.html) - _Comes from the **Chicago Manual of Style** and is used within history and the arts._
 ### [AMA](http://www.amamanualofstyle.com/) - _Developed by the American Medical Association and is used when citing medical research._
+
+# What Does a Citation Tell Us?
+> ### [Schulze, Robin.](http://arts-sciences.buffalo.edu/about-college/meet-dean.html) ["What a Facsimile Edition Can and Cannot Do: Mariane Moore's Diligence Is to Magic as Progress Is to Flight."](https://m.poets.org/poetsorg/poem/diligence-magic-progress-flight) [_Textual Cultures_,](http://textual-cultures.org/) [vol. 6, no. 2, 2011, pp. 84-91.](https://doi.org/10.2979/textcult.6.2.84) 
+
+#### 1. :woman: The authors are people with lives like you and me. :man:
+#### 2. :books: The work title tells us what topics will be discussed. :microscope:
+#### 3. :page_with_curl: The pub. title tells us what academic community the author is participating in. :notebook_with_decorative_cover:
+#### 4. :fallen_leaf: The vol./issue no., year, and page #s provide the last bit of info we need to get to the source. :date:
 
 # Elements of a Good Citation :heavy_check_mark:
 > _As a class, take down the information listed below for two types of works._ :point_down:  
@@ -54,6 +62,5 @@ _All knowledge and intellectual property is covered by copyright laws that prote
 |APA|   |   |   |   |   |   |   |   |   |
 |CMOS|   |   |   |   |   |   |   |   |   |
 
-# Citations Point to Knowledge Gained
-
+# Citation, Meet Machine 
 
