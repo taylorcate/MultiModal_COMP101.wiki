@@ -34,34 +34,8 @@ _All knowledge and intellectual property is covered by copyright laws that prote
 #### 3. :page_with_curl: The pub. title tells us what academic community the author is participating in. :notebook_with_decorative_cover:
 #### 4. :fallen_leaf: The vol./issue no., year, and page #s provide the last bit of info we need to get to the source. :date:
 
-# Elements of a Good Citation :heavy_check_mark:
-> _As a class, take down the information listed below for two types of works._ :point_down:  
-
-**Sample Sources:**    
-["Games as Text, Games as Action: Video Games in the English Classroom" by Catherine Beavis](https://doi.org/10.1002/jaal.275)  
-[_White Teeth_ by Zadie Smith](https://www.penguinrandomhouse.com/books/169680/white-teeth-by-zadie-smith/)  
-- [ ] The Author[s] Name[s]
-- [ ] Title of the Work
-- [ ] Publication Title
-- [ ] Publication Year
-- [ ] Page Numbers
-
-**For Articles**
-- [ ] Volume Number
-- [ ] Issue Number
-- [ ] DOI (Digital Object Identifier) - _sometimes used_
-
-**For Books**
-- [ ] Title of Book 
-- [ ] Editor
-- [ ] Publisher/City
-
-|   |Author[s]|Title|Pub. Title|Editor|Publisher/City|Year|Vol./No.|Page #s|DOI|
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|MLA|   |   |   |   |   |   |   |   |   |
-|APA|   |   |   |   |   |   |   |   |   |
-|CMOS|   |   |   |   |   |   |   |   |   |
-
+# Why We Cite :mag: - Group Assignment
+_Head over to [Issue #1](https://github.com/taylorcate/MultiModal_COMP101/issues/1#issue-429770670) to get started._
 # Citation, Meet Machine: Generators and Online Resources
 _Even when you know what makes a citation good, it can be difficult to remember the exact order the elements go in or what punctuation goes where. Because everyone struggles with this, there are tons of useful resources, guides, and citation generators out there you can use to ensure your citation strategies are always accurate and up-to-date. **BE AWARE!** The generator may not always make a perfect citation; protect yourself by always checking your citations against the latest examples and guides before submitting your work._
 
