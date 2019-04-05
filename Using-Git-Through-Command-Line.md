@@ -26,7 +26,7 @@ This file has been modified from its original rendition made available via [@ebe
 * If you need to **clone** a repository, do so here, because then the new repository will sit as a *child* inside your GitHub directory. Go to the git remote website and get its "Download/Clone" URL by copying it (green icon on right side of the repo's main page). 
 Then, in the Terminal/Command Line Shell, type `git clone` and paste in the the URL after that. So it looks like this for our class repo:
 ````
-git clone https://github.com/RJP43/LiliElbe_EngagedLearners.git
+git clone https://github.com/taylorcate/MultiModal_COMP101.git
 ````
 Hit enter, and watch the lines scroll away in the command line terminal as the repository clones itself on your local computer inside your GitHub directory. 
 
@@ -49,7 +49,7 @@ git pull
 
 3) When you want to share you local changes to the repo with the remote mothership and other collaborators, you need to **add**, **commit**, and **push** those changes. Here's how you do it:
 
-* Make sure you're in the LileElbe_EngagedLearners repo at the top level
+* Make sure you're in the MultiModal_COMP101 repo at the top level
 * Then type:
 ````
 git add .
