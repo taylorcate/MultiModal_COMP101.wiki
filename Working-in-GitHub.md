@@ -81,7 +81,7 @@ Be sure to use the same email address you used when signing up for your GitHub a
 Now if you use the command `ls` you should see a new folder called "MultiModal_COMP101"  
 
 **Committing via Command Line**  
-Please see a detailed walk-through here - [Git_BasicCommands.md](https://github.com/taylorcate/MultiModal_COMP101/wiki/Using-Git-Through-Command-Line)
+_Please see a detailed walk-through here - [Git_BasicCommands.md](https://github.com/taylorcate/MultiModal_COMP101/wiki/Using-Git-Through-Command-Line)_
 
 1. Open terminal / command line shell
 2. Navigate to repo.
