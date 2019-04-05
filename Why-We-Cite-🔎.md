@@ -14,12 +14,17 @@ _Citing sources correctly helps you avoid **Plagiarism**. Depending on your scho
 **2. They show you care about your sources! :mortar_board:**  
 _When you cite, you let your readers know you care about the work being published in your field. You cue the reader into the broader academic discourse surrounding your topic and this, in turn, reflects well on you as a member of that academic community._  
 
-# What Citations do for AUTHORS - scholars publishing in the field
+# What Citations do for AUTHORS - the people you cite
 **1. They help make the work more discoverable! :globe_with_meridians:**  
 _When a source is cited correctly, it helps other scholars find that work and related works much faster. By saturating the network with good citations, we ensure the paths to scholars' work remain open and clear._  
 **2. They protect the author's intellectual property! :lock_with_ink_pen:**  
 _All knowledge and intellectual property is covered by copyright laws that protect authors' work from being used in an unethical or misleading way. By citing correctly, we signal to the author that we respect their rights._
 
+# What Citations do for READERS - as in, your professor 
+**1. They improve the credibility of your claims! :necktie:**  
+_When you use correct citation practices to weave good sources into your paper, you show your teacher there is support in the field for the claims you are making. This also gives the reader a chance to scrutinize other members of the conversation, not just you._  
+**2. They show you know how to research! :bookmark_tabs:**    
+_In order to find good sources, you need to know how to access the resources your school subscribes to. Citing valid sources in your paper shows you put the time in to learn your library and that time paid off._  
 # Citation Styles :womans_hat:
 ### [MLA](https://style.mla.org/) - _Developed by the Modern Language Association and used primarily in language arts, cultural studies, and other humanities disciplines._ 
 ### [APA](https://www.apastyle.org/) - _Developed by the American Psychological Association and used primarily in the social sciences._ 
@@ -35,7 +40,7 @@ _All knowledge and intellectual property is covered by copyright laws that prote
 #### 4. :fallen_leaf: The vol./issue no., year, and page #s provide the last bit of info we need to get to the source. :date:
 
 # Why We Cite :mag: - Group Assignment
-_Head over to [Issue #1](https://github.com/taylorcate/MultiModal_COMP101/issues/1#issue-429770670) to get started._
+_Head over to [Issue #1](https://github.com/taylorcate/MultiModal_COMP101/issues/1#issue-429770670) to get started!_
 # Citation, Meet Machine: Generators and Online Resources
 _Even when you know what makes a citation good, it can be difficult to remember the exact order the elements go in or what punctuation goes where. Because everyone struggles with this, there are tons of useful resources, guides, and citation generators out there you can use to ensure your citation strategies are always accurate and up-to-date. **BE AWARE!** The generator may not always make a perfect citation; protect yourself by always checking your citations against the latest examples and guides before submitting your work._
 
