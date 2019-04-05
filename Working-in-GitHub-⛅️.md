@@ -1,4 +1,4 @@
-_This guide was written by Rebecca Parker- @RJP43 on GitHub - and edited by Taylor Brown._
+_This guide was written by Rebecca Parker- @RJP43 on GitHub - and edited by Taylor Brown for the MultiModal_COMP 101 Class, 2019._
 # Digital Etiquette Expectations  
 **This GitHub repository is PUBLIC.** Therefore, it is important that you maintain a professional, scholarly persona in this digital space. Thus, civil behavior is required from each of you and **accurate citations are required** when referencing source materials, particularly when citing outside of the readings listed on your syllabus. 
 
