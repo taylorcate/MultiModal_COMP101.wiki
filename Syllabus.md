@@ -1,1 +1,11 @@
-_to be populated soon_
+# MultiModal COMP 101
+**Loyola University Chicago, Fall Semester 2019**  
+
+**Instructor:** Ms. Taylor-Cate Brown  
+**Email:** tbrown18@luc.edu  
+**Office:** RM 019 - Cudahy Library  
+**Office Hours:** M,TUE - 11:00 am-2:00 pm, and by appointment  
+
+### Course Description:
+
+
