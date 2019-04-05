@@ -21,10 +21,10 @@ _When a source is cited correctly, it helps other scholars find that work and re
 _All knowledge and intellectual property is covered by copyright laws that protect authors' work from being used in an unethical or misleading way. By citing correctly, we signal to the author that we respect their rights._
 
 # Citation Styles :womans_hat:
-### [MLA](https://style.mla.org/) - _Developed by the Modern Language Association and is used primarily in language arts, cultural studies, and other humanities disciplines._ 
-### [APA](https://www.apastyle.org/) - _Developed by the American Psychological Association and is used primarily in the social sciences._ 
-### [Chicago Style](https://www.chicagomanualofstyle.org/home.html) - _Comes from the **Chicago Manual of Style** and is used within history and the arts._
-### [AMA](http://www.amamanualofstyle.com/) - _Developed by the American Medical Association and is used when citing medical research._
+### [MLA](https://style.mla.org/) - _Developed by the Modern Language Association and used primarily in language arts, cultural studies, and other humanities disciplines._ 
+### [APA](https://www.apastyle.org/) - _Developed by the American Psychological Association and used primarily in the social sciences._ 
+### [Chicago Style](https://www.chicagomanualofstyle.org/home.html) - _Comes from the **Chicago Manual of Style** and used within history and the arts._
+### [AMA](http://www.amamanualofstyle.com/) - _Developed by the American Medical Association and used when citing medical research._
 
 # What Does a Citation Tell Us?
 > ### [Schulze, Robin.](http://arts-sciences.buffalo.edu/about-college/meet-dean.html) ["What a Facsimile Edition Can and Cannot Do: Mariane Moore's Diligence Is to Magic as Progress Is to Flight."](https://m.poets.org/poetsorg/poem/diligence-magic-progress-flight) [_Textual Cultures_,](http://textual-cultures.org/) [vol. 6, no. 2, 2011, pp. 84-91.](https://doi.org/10.2979/textcult.6.2.84) 
