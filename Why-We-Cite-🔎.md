@@ -62,5 +62,17 @@ _All knowledge and intellectual property is covered by copyright laws that prote
 |APA|   |   |   |   |   |   |   |   |   |
 |CMOS|   |   |   |   |   |   |   |   |   |
 
-# Citation, Meet Machine 
+# Citation, Meet Machine: Generators and Online Resources
+_Even when you know what makes a citation good, it can be difficult to remember the exact order the elements go in or what punctuation goes where. Because everyone struggles with this, there are tons of useful resources, guides, and citation generators out there you can use to ensure your citation strategies are always accurate and up-to-date. **BE AWARE!** The generator may not always make a perfect citation; protect yourself by always checking your citations against the latest examples and guides before submitting your work._
+
+### Citation Style Guides: 
+ - [Purdue Owl Online Writing Lab - Research and Citation Resources](https://owl.purdue.edu/owl/research_and_citation/resources.html)  
+ - [MLA Style Center](https://style.mla.org/mla-format/)
+ - [Chicago Manual of Style _Online_](https://www.chicagomanualofstyle.org/home.html)
+ - [APA Style Guide](https://www.apastyle.org/)
+
+### Citation Generators: 
+ - [Citation Machine - APA](http://www.citationmachine.net/apa/cite-a-book)
+ - [Citation Machine - MLA](http://www.citationmachine.net/mla/cite-a-website)
+ - [Citation Machine - CMOS](http://www.citationmachine.net/chicago/cite-a-journal/manual)
 
