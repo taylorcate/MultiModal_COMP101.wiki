@@ -1,4 +1,4 @@
-![Opera Meme - You get a citation! You get a citation! Everyone gets a citation!](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/YouGetACitation.jpg)
+![Opera Meme - You get a citation! You get a citation! Everyone gets a citation!](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/Class_Resources/Images%20and%20Memes/YouGetACitation.jpg)
 
 # What is a Citation? 
 > A reference to a published or unpublished source. [_-Wikipedia_](https://en.wikipedia.org/wiki/Citation)
@@ -57,5 +57,5 @@ _Even when you know what makes a citation good, it can be difficult to remember 
  - [Citation Machine - MLA](http://www.citationmachine.net/mla/cite-a-website)
  - [Citation Machine - CMOS](http://www.citationmachine.net/chicago/cite-a-journal/manual)
 
-![Lord of the Rings Meme - One does not simply write a research paper without citing sources](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/OneDoesNotSimplyWriteWithoutCiting.jpg)
+![Lord of the Rings Meme - One does not simply write a research paper without citing sources](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/Class_Resources/Images%20and%20Memes/OneDoesNotSimplyWriteWithoutCiting.jpg)
 
