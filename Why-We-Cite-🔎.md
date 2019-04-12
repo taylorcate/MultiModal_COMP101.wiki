@@ -44,7 +44,7 @@ _In order to find good sources, you need to know how to access the resources you
 # Why We Cite :mag: - Group Assignment
 _Head over to [Issue #1](https://github.com/taylorcate/MultiModal_COMP101/issues/1#issue-429770670) to get started!_
 # Citation, Meet Machine: Generators and Online Resources
-_Even when you know what makes a citation good, it can be difficult to remember the exact order the elements go in or what punctuation goes where. Because everyone struggles with this, there are tons of useful resources, guides, and citation generators out there you can use to ensure your citation strategies are always accurate and up-to-date. **BE AWARE!** The generator may not always make a perfect citation; protect yourself by always checking your citations against the latest examples and guides before submitting your work._
+_Even when you know how to make a good citation, it can be difficult to remember the exact order the elements go in. Because everyone struggles with this, there are tons of useful resources, guides, and citation generators out there you can use to ensure your citation strategies are always accurate and up-to-date. **BE AWARE!** The generator may not always make a perfect citation; protect yourself by always checking your citations against the latest examples and guides before submitting your work._
 
 ### Citation Style Guides: 
  - [Purdue Owl Online Writing Lab - Research and Citation Resources](https://owl.purdue.edu/owl/research_and_citation/resources.html)  
