@@ -22,7 +22,7 @@ _When a source is cited correctly, it helps other scholars find that work and re
 **2. They protect the author's intellectual property! :lock_with_ink_pen:**  
 _All knowledge and intellectual property is covered by copyright laws that protect authors' work from being used in an unethical or misleading way. By citing correctly, we signal to the author that we respect their rights._
 
-# What Citations do for READERS - as in, your professor 
+# What Citations do for READERS - as in, US  
 **1. They improve the credibility of your claims! :necktie:**  
 _When you use correct citation practices to weave good sources into your paper, you show your teacher there is support in the field for the claims you are making. This also gives the reader a chance to scrutinize other members of the conversation, not just you._  
 **2. They show you know how to research! :bookmark_tabs:**    
