@@ -1,5 +1,5 @@
 ![a classic lenovo desktop computer and keyboard created in MS Paint](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/Class_Resources/Images%20and%20Memes/LenovoKeyboard_multimodalCOMPAsset%201%40120x.png)
-# Welcome top MultiModal COMP 101!  
+# Welcome to MultiModal COMP 101!  
 ## _:fist: SOCIAL PROTEST IN VIRAL NETWORKS_  
 **Loyola University Chicago, Fall Semester 2019**  
 **MM_COMP101: Section A - MWF 10:00-11:00 am; Crown Center, Rm. 114**  
