@@ -21,5 +21,9 @@ Once I've graded an assignment, I will add the `"returned"` label to you Issue.
 **PLEASE NOTE: Your grade will not be posted publicly, but will be emailed to you via the email address used to create your GitHub account.**  
 
 # :pencil2: Editing and Adding New Comments
-Once you know how to add new issues, adding new comments is a breeze :leaves:. Simply enter an Issue and begin typing in the available, blank, comment window that looks like this: 
+Once you know how to add new issues, adding new comments is a breeze :leaves:. Simply click on an Issue and begin typing in the available, blank, comment window that looks like this:  
+
+![Adding new comments to Issues](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/Class_Resources/Images%20and%20Memes/AddNewComments_MMCOMP.png)
+When you're happy with your entry, select `"Comment"` to make your writing live. 
+At some point we all want to make changes to the things we've written. To edit a comment in an Issue, simply click on the `three dot menu` to the far right of the comment window, then select `"Edit"`.
 
