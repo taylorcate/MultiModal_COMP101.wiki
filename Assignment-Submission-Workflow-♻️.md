@@ -25,5 +25,11 @@ Once you know how to add new issues, adding new comments is a breeze :leaves:. S
 
 ![Adding new comments to Issues](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/Class_Resources/Images%20and%20Memes/AddNewComments_MMCOMP.png)
 When you're happy with your entry, select `"Comment"` to make your writing live. 
-At some point we all want to make changes to the things we've written. To edit a comment in an Issue, simply click on the `three dot menu` to the far right of the comment window, then select `"Edit"`.
+At some point we all want to make changes to the things we've written. To edit a comment in an Issue, simply click on the `three dot menu` to the far right of the comment window, then select `"Edit"`.  
+![Edit a comment](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/Class_Resources/Images%20and%20Memes/EditAComment_MMCOMP.png)
+
+# :womans_hat: Styling Comments with Markdown
+For all assignments composed on GitHub you will use Markdown to style your work. [Defined by Wikipedia](https://en.wikipedia.org/wiki/Markdown), Markdown is 
+> a lightweight markup language with plain text formatting syntax...Markdown is often used to format readme files, for writing messages in online discussion forums, and to create rich text using a plain text editor.  
+By styling your comments and essays with Markdown, you provide your machine with useful information about the way you'd like that work to be displayed. If you visit the revision history of this page, you will notice 
 
