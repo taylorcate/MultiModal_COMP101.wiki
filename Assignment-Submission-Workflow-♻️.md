@@ -30,6 +30,8 @@ At some point we all want to make changes to the things we've written. To edit a
 
 # :womans_hat: Styling Comments with Markdown
 For all assignments composed on GitHub you will use Markdown to style your work. [Defined by Wikipedia](https://en.wikipedia.org/wiki/Markdown), Markdown is 
-> a lightweight markup language with plain text formatting syntax...Markdown is often used to format readme files, for writing messages in online discussion forums, and to create rich text using a plain text editor.  
-By styling your comments and essays with Markdown, you provide your machine with useful information about the way you'd like that work to be displayed. If you visit the revision history of this page, you will notice 
+> a lightweight markup language with plain text formatting syntax...Markdown is often used to format readme files, for writing messages in online discussion forums, and to create rich text using a plain text editor.
+  
+By styling your comments and essays with Markdown, you provide your machine with useful information about the way you'd like that work to be displayed. If you visit the revision history of this page, you will notice the page's text accompanied by various symbols and links. These symbols are what tells the computer to change the appearance and hypertextuality of a comment, page, or README.md file composed in GitHub. Part of the learning objectives for this course are to become comfortable using Markdown for daily writing tasks, in this class and beyond. Once you memorize a few key symbols, made easier by GitHub's WYSIWYG structure, you will be able to style your works in all sorts of creative ways.
+[_Here's a great Markdown cheat sheet created by Adam Pritchard to get you started!_](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
