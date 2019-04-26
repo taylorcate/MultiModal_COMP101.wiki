@@ -1,6 +1,6 @@
 _Links in this page lead to a Sample Student account used to illustrate student participation on GitHub. This account is fictional and is merely representative of the work expected of students in the MultiModal_COMP101 class._
 
-# :dart: Where to Submit Your Work  
+# :dart: Where to Do Your Work  
 In this class, your Issues Board will be where your compose, brainstorm, and share the majority of your work. We've already discussed the primary purposes of the [**Issues Board for the Class Repo**](https://github.com/taylorcate/MultiModal_COMP101/issues), but you will also use **your own personal Issues Board** (added to your forked repository) to submit graded assignments and to work on drafts of papers. To set this up, [**navigate to your forked MultiModal_COMP101 Repository**](https://github.com/MichaelCrichton/MultiModal_COMP101) and select `"Settings."` Then, scroll down to `"Features"` and confirm that the **Issues box** is checked :heavy_check_mark:. Once you do that you're ready to go! Simply locate the Issues tab in your repo dashboard and begin adding Issues. 
 
 # :bookmark: Customizing Your Labels
@@ -32,6 +32,14 @@ For all assignments composed on GitHub you will use Markdown to style your work.
   
 By styling your comments and essays with Markdown, you provide your machine with useful information about the way you'd like that work to be displayed. If you visit the revision history of this page, you will notice the page's text accompanied by various symbols and links. These symbols are what tells the computer to change the appearance and hypertextuality of a comment, page, or README.md file composed in GitHub. Part of the learning objectives for this course are to become comfortable using Markdown for daily writing tasks, in this class and beyond. Once you memorize a few key symbols, made easier by GitHub's WYSIWYG structure, you will be able to style your works in all sorts of creative ways.
 [_Here's a great Markdown cheat sheet created by Adam Pritchard to get you started!_](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+# :inbox_tray: Submitting Your Work
+Once you've constructed a good Issue on your personal Issues Board, it's time to link to your Issue on the [Class Project Board](https://github.com/taylorcate/MultiModal_COMP101/projects).  
+When you have your Issue pulled up on the screen, you may either copy the URL from the search bar (essentially linking the entire Issue) **or** select `"Copy link"` from the `three dot menu` on the comment you would like to direct me to. Once you have a link to your submission copied, navigate to the Class Project Board and locate the Assignment you'd like to submit to. From there you will be taken to the board you will link you Issue to.  
+
+> EXAMPLE: If you want to submit a reading response, locate the [Weekly Reading Responses](https://github.com/taylorcate/MultiModal_COMP101/projects/2) project, find the column for week you're submitting to, click the `+` sign to add a Note to the column, then paste your Issue link into the Note using the link Markdown notation.
+
+When you're all set the  
 
 # :warning: Running into Problems 
 If you experience problems during any of this set up process, speak to me after class or send me an email describing the issue you're having. **DON'T PANIC!!** Getting used to new technologies and applications requires a lot of patience and forgiveness. Sometimes setting the laptop aside and focusing on something else makes way for the solution to break through.  
