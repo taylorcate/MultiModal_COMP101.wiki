@@ -6,7 +6,7 @@ In this class, your Issues Board will be your best friend. We've already discuss
 # :bookmark: Customizing Your Labels
 To keep things organized, I've come up with some labels you will attach to your Issues as they develop and grow. However, when you first set up your Issues board you will need to customize your Issues to match the ones in the Class Repo. To do this, navigate to your Issues board and select `"Labels"`. 
  
-![customizing labels, screenshot #1](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/Class_Resources/Images%20and%20Memes/CustomizingLabels_MMCOMP.png)  
+![customizing labels, screenshot #1](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/76da02a7a159d3a1883f13e4f4efe5a13986217c/Class_Resources/Images%20and%20Memes/CustomizingLabels_MMCOMP.png)  
 
 You will notice a number of GitHub generated labels available for you to use. For our purposes we will disregard the auto-generated labels and stick to seven I've designed. Simply delete the existing labels or edit them to match the ones listed below. _**Please Note! Your labels can be whatever color you like as long as they match the notation provided in the Class Repo.**_  
  
