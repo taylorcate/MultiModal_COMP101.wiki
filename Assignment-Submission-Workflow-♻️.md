@@ -37,11 +37,15 @@ By styling your comments and essays with Markdown, you provide your machine with
 Once you've constructed a good Issue on your personal Issues Board, it's time to link to your Issue on the [Class Project Board](https://github.com/taylorcate/MultiModal_COMP101/projects).  
 When you have your Issue pulled up on the screen, you may either copy the URL from the search bar (essentially linking the entire Issue) **or** select `"Copy link"` from the `three dot menu` on the comment you would like to direct me to. Once you have a link to your submission copied, navigate to the Class Project Board and locate the Assignment you'd like to submit to. From there you will be taken to the board you will link you Issue to.  
 
-> EXAMPLE: If you want to submit a reading response, locate the [Weekly Reading Responses](https://github.com/taylorcate/MultiModal_COMP101/projects/2) project, find the column for week you're submitting to, click the `+` sign to add a Note to the column, then paste your Issue link into the Note using the link Markdown notation.
+> EXAMPLE: If you want to submit a reading response, locate the [Weekly Reading Responses](https://github.com/taylorcate/MultiModal_COMP101/projects/2) project, find the column for the week you're submitting to, click the `+` sign to add a Note to the column, paste your Issue link into the Note, then select `"Add"`. 
 
-When you're all set the  
+When you're all set a small card with your linked Issue will appear in the project column like this:  
+ 
+![Adding Issues to the Class Project Board](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/Class_Resources/Images%20and%20Memes/LinkingYourIssuesToProjects_MMCOMP.png)  
+
+**Make sure you use appropriate labels for your Issue so I know you're ready for me to grade your assignment!**
 
 # :warning: Running into Problems 
-If you experience problems during any of this set up process, speak to me after class or send me an email describing the issue you're having. **DON'T PANIC!!** Getting used to new technologies and applications requires a lot of patience and forgiveness. Sometimes setting the laptop aside and focusing on something else makes way for the solution to break through.  
+If you experience problems at any stage of this process, please speak to me after class or send me an email describing the issue you're having. **DON'T PANIC!!** Getting used to new technologies and applications requires a lot of patience and forgiveness. Sometimes setting the laptop aside and focusing on something else makes way for the solution to break through.  
 **Email:** tbrown18@luc.edu  
 **Office Hours:** M,TUE - 11:00 am-2:00 pm, and by appointment
