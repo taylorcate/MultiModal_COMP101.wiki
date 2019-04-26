@@ -3,6 +3,12 @@ _Links in this page lead to a Sample Student account used to illustrate student 
 # :dart: Where to Submit Your Work  
 In this class, your Issues Board will be your best friend. We've already discussed the primary purposes of the Issues Board for the MAIN CLASS REPOSITORY, but you will also use your own personal Issues Board (added to your forked repository) to submit graded assignments and to work on drafts of papers. To set this up, [**navigate to your forked MultiModal_COMP101 Repository**](https://github.com/MichaelCrichton/MultiModal_COMP101) and select `"Settings."` Then, scroll down to `"Features"` and confirm that the **Issues box** is checked :heavy_check_mark:. Once you do that you're ready to go! Simply locate the Issues tab in your repo dashboard and begin adding Issues. 
 
+# :bookmark: Customizing Your Labels
+To keep things organized, I've come up with some labels you will attach to your Issues as they develop and grow. When you first set up your Issues board, however, you will need to customize your Issues to match the ones in the Class Repo. To do this, navigate to your Issues board and select `"Labels"`.  
+![customizing labels, screenshot #1](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/Class_Resources/Images%20and%20Memes/CustomizingLabels_MMCOMP.png)
+You will notice a number of GitHub generated labels available for you to use. For our purposes, however, we will stick to seven key labels. Simply 
+
+
 # :heavy_plus_sign: Adding a New Issue  
 When you are ready to begin working on an assignment, you'll want to [**open a new Issue on your personal board**](https://github.com/MichaelCrichton/MultiModal_COMP101/issues). First, you will give your Issue a title; this should reflect the assignment you are working on (i.e. Meme Evolution Reflection Paper - Draft One). Next, give your Issue some sort of description—you might want to copy the assignment description from the syllabus into that comment box just so you have the assignment close at hand when you're working on it. Then, click `"Submit new issue"` to finalize your edits. Once you've created your Issue, assign yourself using the right, sidebar option under `"Assignees"`. Then, [add labels](https://github.com/taylorcate/MultiModal_COMP101/labels) to your Issue to help others, particularly me, understand what stage your work is in. To do this, click the `"Labels"` link to display available labels, then check the ones that apply.  
  
