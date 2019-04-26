@@ -34,7 +34,6 @@ By styling your comments and essays with Markdown, you provide your machine with
 [_Here's a great Markdown cheat sheet created by Adam Pritchard to get you started!_](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 # :warning: Running into Problems 
-If you experience problems during any of this set up process, speak to me after class or send me an email describing the issue you're having. **DON'T PANIC!!** Getting used to new technologies and applications requires a lot of patience and forgiveness. Sometimes setting the laptop aside and focusing on something else makes way for the solution to break through. My email and office hours are listed below for your reference: 
-
+If you experience problems during any of this set up process, speak to me after class or send me an email describing the issue you're having. **DON'T PANIC!!** Getting used to new technologies and applications requires a lot of patience and forgiveness. Sometimes setting the laptop aside and focusing on something else makes way for the solution to break through.  
 **Email:** tbrown18@luc.edu  
 **Office Hours:** M,TUE - 11:00 am-2:00 pm, and by appointment
