@@ -1,14 +1,15 @@
 _Links in this page lead to a Sample Student account used to illustrate student participation on GitHub. This account is fictional and is merely representative of the work expected of students in the MultiModal_COMP101 class._
 
 # :dart: Where to Submit Your Work  
-In this class, your Issues Board will be your best friend. We've already discussed the primary purposes of the Issues Board for the MAIN CLASS REPOSITORY, but you will also use your own personal Issues Board (added to your forked repository) to submit graded assignments and to work on drafts of papers. To set this up, [**navigate to your forked MultiModal_COMP101 Repository**](https://github.com/MichaelCrichton/MultiModal_COMP101) and select `"Settings."` Then, scroll down to `"Features"` and confirm that the **Issues box** is checked :heavy_check_mark:. Once you do that you're ready to go! Simply locate the Issues tab in your repo dashboard and begin adding Issues. 
+In this class, your Issues Board will be where your compose, brainstorm, and share the majority of your class work. We've already discussed the primary purposes of the [**Issues Board for the Class Repo**](https://github.com/taylorcate/MultiModal_COMP101/issues), but you will also use your own personal Issues Board (added to your forked repository) to submit graded assignments and to work on drafts of papers. To set this up, [**navigate to your forked MultiModal_COMP101 Repository**](https://github.com/MichaelCrichton/MultiModal_COMP101) and select `"Settings."` Then, scroll down to `"Features"` and confirm that the **Issues box** is checked :heavy_check_mark:. Once you do that you're ready to go! Simply locate the Issues tab in your repo dashboard and begin adding Issues. 
 
 # :bookmark: Customizing Your Labels
 To keep things organized, I've come up with some labels you will attach to your Issues as they develop and grow. However, when you first set up your Issues board you will need to customize your Issues to match the ones in the Class Repo. To do this, navigate to your Issues board and select `"Labels"`. 
  
 ![customizing labels, screenshot #1](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/76da02a7a159d3a1883f13e4f4efe5a13986217c/Class_Resources/Images%20and%20Memes/CustomizingLabels_MMCOMP.png)  
 
-You will notice a number of GitHub generated labels available for you to use. For our purposes we will disregard the auto-generated labels and stick to seven I've designed. Simply delete the existing labels or edit them to match the ones listed below. _**Please Note! Your labels can be whatever color you like as long as they match the notation provided in the Class Repo.**_  
+You will notice a number of GitHub generated labels available for you to use. For our purposes we will disregard the auto-generated labels and stick to seven I've designed. Simply delete the existing labels or edit them to match the ones listed below.  
+_**Please Note! Your labels can be whatever color you like as long as they match the notation provided in the Class Repo.**_  
  
 ![available labels](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/Class_Resources/Images%20and%20Memes/MMCOMP_Labels.png)  
 
@@ -18,3 +19,7 @@ When you are ready to begin working on an assignment, you'll want to [**open a n
   
 Once I've graded an assignment, I will add the `"returned"` label to you Issue.  
 **PLEASE NOTE: Your grade will not be posted publicly, but will be emailed to you via the email address used to create your GitHub account.**  
+
+# :pencil2: Editing and Adding New Comments
+Once you know how to add new issues, adding new comments is a breeze :leaves:. Simply enter an Issue and begin typing in the available, blank, comment window that looks like this: 
+
