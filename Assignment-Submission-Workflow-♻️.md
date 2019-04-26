@@ -16,7 +16,7 @@ _**Please Note! Your labels can be whatever color you like as long as they match
 
 # :heavy_plus_sign: Adding a New Issue  
 When you are ready to begin working on an assignment, you'll want to [**open a new Issue on your personal board**](https://github.com/MichaelCrichton/MultiModal_COMP101/issues). First, you will give your Issue a title; this should reflect the assignment you are working on (e.g. [Meme Evolution Reflection Paper - Draft One](https://github.com/MichaelCrichton/MultiModal_COMP101/issues/1)). Next, give your Issue some sort of description—you might want to copy the assignment description from the syllabus into that comment box just so you have the assignment close at hand when you're working on it. Then, click `"Submit new issue"` to finalize your edits. Once you've created your Issue, assign yourself using the right, sidebar option under `"Assignees"`. Then, [add labels](https://github.com/taylorcate/MultiModal_COMP101/labels) to your Issue to help others, particularly me, understand what stage your work is in. To do this, click the `"Labels"` link to display available labels, then check the ones that apply. Once I've graded an assignment, I will add the `"returned"` label to you Issue.    
-**PLEASE NOTE: Your grade will not be posted publicly, but will be emailed to you via the email address used to create your GitHub account.**  
+**PLEASE NOTE: Your grade will not be pmade public on GitHub but will be posted privately on Sakai.**  
 
 # :pencil2: Editing and Adding New Comments
 Once you know how to add new issues, adding new comments is a breeze :leaves:. Simply click on an Issue and begin typing in the available, blank, comment window that looks like this:  
