@@ -1,6 +1,6 @@
 _Links in this page lead to a Sample Student account used to illustrate student participation on GitHub. This account is fictional and is merely representative of the work expected of students in the MultiModal_COMP101 class._
 
-# :dart: Where to Do Your Work  
+# :dart: Where You'll Do Your Work  
 In this class, your Issues Board will be where your compose, brainstorm, and share the majority of your work. We've already discussed the primary purposes of the [**Issues Board for the Class Repo**](https://github.com/taylorcate/MultiModal_COMP101/issues), but you will also use **your own personal Issues Board** (added to your forked repository) to submit graded assignments and to work on drafts of papers. To set this up, [**navigate to your forked MultiModal_COMP101 Repository**](https://github.com/MichaelCrichton/MultiModal_COMP101) and select `"Settings."` Then, scroll down to `"Features"` and confirm that the **Issues box** is checked :heavy_check_mark:. Once you do that you're ready to go! Simply locate the Issues tab in your repo dashboard and begin adding Issues. 
 
 # :bookmark: Customizing Your Labels
