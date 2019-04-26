@@ -33,7 +33,7 @@ For all assignments composed on GitHub you will use Markdown to style your work.
 By styling your comments and essays with Markdown, you provide your machine with useful information about the way you'd like that work to be displayed. If you visit the revision history of this page, you will notice the page's text accompanied by various symbols and links. These symbols are what tells the computer to change the appearance and hypertextuality of a comment, page, or README.md file composed in GitHub. Part of the learning objectives for this course are to become comfortable using Markdown for daily writing tasks, in this class and beyond. Once you memorize a few key symbols, made easier by GitHub's WYSIWYG structure, you will be able to style your works in all sorts of creative ways.
 [_Here's a great Markdown cheat sheet created by Adam Pritchard to get you started!_](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
-## :warning: Running into Problems 
+# :warning: Running into Problems 
 If you experience problems during any of this set up process, speak to me after class or send me an email describing the issue you're having. **DON'T PANIC!!** Getting used to new technologies and applications requires a lot of patience and forgiveness. Sometimes setting the laptop aside and focusing on something else makes way for the solution to break through. My email and office hours are listed below for your reference: 
 
 **Email:** tbrown18@luc.edu  
