@@ -1,3 +1,4 @@
+## Assignment Schedule :card_index:
 
 Date | Week | Unit | Topics
 ---  | ---  | ---  | ---   
@@ -19,3 +20,10 @@ Dec 2-6 | Week 15 | Last Week of Classes | **Monday** - Group Progress Reports. 
 Dec 9-13 | Week 16 | Finals Week | _**NO CLASS THIS WEEK! [Final Essay Due Wednesday, Dec 11th at 11:59 pm](https://github.com/taylorcate/MultiModal_COMP101/projects/3#column-5220547)**_
 
 
+## Reading Schedule :book:
+
+Date | Week | Unit | Topics
+---  | ---  | ---  | ---   
+Aug 26-30 | Week 01 | Git Control | _Read Class Tutorials,_ ["Working in GitHub"](https://github.com/taylorcate/MultiModal_COMP101/wiki/Working-in-GitHub-%E2%9B%85%EF%B8%8F) & ["Submitting Your Work"](https://github.com/taylorcate/MultiModal_COMP101/wiki/Assignment-Submission-Workflow-%E2%99%BB%EF%B8%8F)
+Sep 3-6 | Week 02 | What/Who Are We Writing For? | _Read Memes to Movements (M2M),_ "Introduction" & _Twitter and Tear Gas (T&TG)_ "Preface"
+Sep 9-13 | Week 03 |What is a Community? | _Read M2M,_ "Chapter 1" & _T&TG,_ "1 A Networked Public"
