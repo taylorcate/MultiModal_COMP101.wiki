@@ -38,5 +38,5 @@ Nov 4-8 | Week 11 | Effective Research | _Read T&TG,_ "8 - Signaling Power and S
 Nov 11-15 | Week 12 | Research in Action | _Read T&TG,_ "9 - Governments Strike Back" & _Listen to WriteCast,_ ["Episode 13 - 60 Minutes or 60 Seconds: Maximizing Your Time With Writing Resources"](https://player.fm/series/writecast-a-casual-conversation-for-serious-writers-2135896/ep-60-minutes-or-60-seconds-maximizing-your-time-with-writing-resources-episode-13)
 Nov 18-22 | Week 13 | Sharing Tools | _Read M2M,_ "Chapter 7 - Fields (Including 7.1 & 7.2)" & _T&TG,_ "Epilogue - The Uncertain Climb"
 Nov 25-27 | Week 14 | Process as Progress | _Listen to WriteCast,_ ["Episode 57 - Steps for Revising, Part I: The Big Stuff"](https://player.fm/series/writecast-a-casual-conversation-for-serious-writers-2135896/steps-for-revising-part-i-the-big-stuff) & ["Episode 58 - Steps for Revising, Part II: The Small Stuff"](https://player.fm/series/writecast-a-casual-conversation-for-serious-writers-2135896/steps-for-revising-part-ii-the-small-stuff-episode-58)
-
+Dec 2-6 | Week 15 | Last Week of Classes | _**NO READINGS THIS WEEK!**_
 
