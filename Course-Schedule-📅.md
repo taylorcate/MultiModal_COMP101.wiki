@@ -1,4 +1,4 @@
-## Class Schedule :card_index:
+## Class :school:/Assignment :pencil: Schedule 
 
 Date | Week | Unit | Topics
 ---  | ---  | ---  | ---   
