@@ -15,8 +15,7 @@ Nov 4-8 | Week 11 | Effective Research | **Monday** - Learning the Library. **We
 Nov 11-15 | Week 12 | Research in Action | **Monday** - In-Class Research Day. **Wednesday** - Research Reflection, [_Annotated Bibliographies Due!_](https://github.com/taylorcate/MultiModal_COMP101/projects/5#column-5186562) **Friday** - Must Have Essay Option and Topic Chosen, [_Eleventh Weekly Reading Response Due!_](https://github.com/taylorcate/MultiModal_COMP101/projects/2#column-5186572)
 Nov 18-22 | Week 13 | Sharing Tools | **Monday** - Digital Toolbox Show and Tell. **Wednesday** - Network Support In-Class Exercise, [_First "Draft" of Final Essay Due!_](https://github.com/taylorcate/MultiModal_COMP101/projects/3#column-5186640) **Friday** - [_Twelfth Weekly Reading Response Due!_](https://github.com/taylorcate/MultiModal_COMP101/projects/2#column-5186639) 
 Nov 25-27 | Week 14 | Process as Progress | **Monday** - Discuss Readings. **Wednesday** - In-Class Workday for Final Essay. **Friday** - **_no class!_ _no reading response due!_** [**Happy Thanksgiving!**](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/Class_Resources/Images%20and%20Memes/Turkeymeme_Butterball.jpg)
-Nov 12 | Week 15 | JavaScript       | Intro to JavaScript
-Nov 19 | Week 16 | JavaScript       | JS in the Browser, jQuery, axios
-Nov 26 | Week 17 | JavaScript       | Intro to React
-Dec 03 | Week 18 | _INTERVIEWS_     | &nbsp;
-Dec 10 | Week 19 | JavaScript       | React
+Dec 2-6 | Week 15 | Last Week of Classes | **Monday** - Group Progress Reports. **Wednesday** - In-Class Workday. **Friday** - In-Class Recap and Reflection, Course Evaluations. _**no reading response due!**_
+Dec 9-13 | Week 16 | Finals Week | _**NO CLASS THIS WEEK! Final Essay Due Wednesday, Dec 11th at 11:59 pm**_
+
+
