@@ -1,4 +1,4 @@
-## Class :school: & Assignment :pencil: Schedule 
+## :school: :pencil: Class & Assignment Schedule 
 
 Date | Week | Unit | Topics
 ---  | ---  | ---  | ---   
@@ -21,7 +21,7 @@ Dec 9-13 | Week 16 | Finals Week | _**NO CLASS THIS WEEK! [Final Essay Due Wedne
 
 
 
-## Reading :book: & Episode :headphones: Schedule
+## :book: :headphones: Reading & Episode Schedule
 
 Date | Week | Unit | Readings
 ---  | ---  | ---  | ---   
