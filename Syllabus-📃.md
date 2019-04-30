@@ -31,6 +31,17 @@ _**Also Available as an [Open Access Document Online](https://www.twitterandtear
 
 **Students will also listen to a number of [WriteCast](https://shows.pippa.io/5a9f1ed472e1c6d20212187c) episodes created by Writing Instructors at Walden University.** 
 
+### Course Requirements and Grading:
+[**Weekly Reading Responses**](https://github.com/taylorcate/MultiModal_COMP101/projects/2) **(700 Words) 20%**  
+[**Meme Evolution Project & Reflection**](https://github.com/taylorcate/MultiModal_COMP101/projects/1) **(1-2 pgs.) 10%**  
+[**The Process Essay**](https://github.com/taylorcate/MultiModal_COMP101/projects/4) **(3-4 pgs.) 15%**  
+[**Annotated Bibliography**](https://github.com/taylorcate/MultiModal_COMP101/projects/5) **(about 3 pgs.) 10%**  
+[**Researched Argument - Visual/Audio Essay**](https://github.com/taylorcate/MultiModal_COMP101/projects/3) **(Length Varies) 20%**  
+[**Final Reflection**](https://github.com/taylorcate/MultiModal_COMP101/projects/6) **(1-2 pgs.) 15%**  
+**Participation: Attendance, Group-Work, In-Class Writing - 10%**
+
+
+
 ### Attendance and Tolerance: 
 This class depends on students **arriving on time and ready to participate.** Frequently missing class or coming unprepared will result in a failing grade for the course. **I will take attendance at the beginning of every class.** If there are circumstances outside of your control that prevent you from coming, I should be notified as soon as possible to avoid any unexcused absences. Students must also come to class with **open minds and ears,** willing to listen to others' perspectives as they construct their own. **Derogatory, hurtful, un-evidenced, and hateful comments and actions will not be tolerated.** I expect this tolerance for others' to extend to our digital spaces as well. Should any student or contributor add content or commentary that does not comply with these standards, **it will be removed immediately and disciplinary action will be sought.**  
 
