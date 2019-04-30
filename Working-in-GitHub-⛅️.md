@@ -23,7 +23,7 @@ _**Think of this space as a community discussion thread.**_
 
 _**While it may seem more convenient to respond to issue-board postings via email when you are notified of new updates, we ask that you select the option to view on GitHub and reply on the interface instead of within your email.**_ Our reason for this request is because replies via email copy the text of the email in your response on the issues-board. This adds unnecessary bloat to our discussion threads and creates for a messy board. We ask that if, out of convenience or desire to respond quickly, you do respond via email you return by our next class period to revise your reply and remove the excess email text. You can edit your reply by clicking on the three-dot icon on the top-right corner of your comment and selecting the edit option. Going forward I will add the peaking eyes (:eyes:) emoji to replies that need revision.
 
-## Uploading to the SANDBOX
+## Uploading to Class Folders
 Students can contribute content to this repository, beyond creating new issues-board discussions, by uploading files directly on the Github interface or by using Git at the command line on your computer. While uploading directly through GitHub is convenient, contributing content in this way is limiting for the uploader compared to the options that become available when a student is willing to commit a bit further.
 
 ### Uploading directly on GitHub
