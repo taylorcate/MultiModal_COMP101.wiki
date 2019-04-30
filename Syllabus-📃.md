@@ -101,4 +101,4 @@ writing tutors who will meet with you by appointment and sometimes on a walk-in 
 center tutors DO NOT proofread, check spelling, or edit. They DO help you develop your writing skills so
 that you can better revise, proofread, and edit your own work. [See the website for hours.](https://www.luc.edu/writing/aboutus/)
 
-_Students with disabilities and who require learning accommodations should contact me directly via email and I can connect you to appropriate resources._
+_Students with disabilities and those that require learning accommodations should contact me directly via email and I can connect you to appropriate resources._
