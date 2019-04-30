@@ -32,5 +32,7 @@ Sep 23-27 | Week 05 | Writing as Process | _Read M2M,_ "Chapter 3 (Including 3.1
 Sep 30-Oct 4 | Week 06 | What's _Your_ Process? | _Read M2M,_ "Chapter 4 (Including 4.1, 4.2, & 4.3) Narrating Our Way to Power" & _Listen to WriteCast,_ ["Episode 14 - The 5 Rs of Revision"](https://player.fm/series/writecast-a-casual-conversation-for-serious-writers-2135896/the-5-rs-of-revision-episode-14) 
 Oct 7-11 | Week 07 | Building on Process | _Read M2M,_ "Chapter 5 (Including 5.1, 5.2, & 5.3) Chaos Magic" & _T&TG,_ "5 - Technology and People"
 Oct 14-18 | Week 08 | _Fall Break_ & Everything's an Argument| _Read M2M,_ "Chapter 6 (Including 6.1, 6.2, & 6.3) A Contest of Memes) & _Listen to WriteCast,_ ["Episode 51 - Using Evidence in Academic Writing"](https://player.fm/series/writecast-a-casual-conversation-for-serious-writers-2135896/using-evidence-in-academic-writing-episode-51)
+Oct 21-25 | Week 09 | The Visual Essay | _Read T&TG,_ "6 - Platforms and Algorithms" & _Listen to WriteCast,_ ["Episode 36 - Social Change and Difficult Conversations"](https://player.fm/series/writecast-a-casual-conversation-for-serious-writers-2135896/social-change-and-difficult-conversations-episode-36)
+Oct 28-Nov 1 | Week 10 | The Audio Essay/Podcast | _Read T&TG,_ "7 - Names and Connections" & _Listen to WriteCast,_ ["Episode 4 - Social Change and Scholarly Writing: Balancing Passion and Objectivity"](https://player.fm/series/writecast-a-casual-conversation-for-serious-writers-2135896/social-change-and-scholarly-writing-balancing-passion-and-objectivity-episode-4)
 
 
