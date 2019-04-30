@@ -26,4 +26,5 @@ Date | Week | Unit | Topics
 ---  | ---  | ---  | ---   
 Aug 26-30 | Week 01 | Git Control | _Read Class Tutorials,_ ["Working in GitHub"](https://github.com/taylorcate/MultiModal_COMP101/wiki/Working-in-GitHub-%E2%9B%85%EF%B8%8F) & ["Submitting Your Work"](https://github.com/taylorcate/MultiModal_COMP101/wiki/Assignment-Submission-Workflow-%E2%99%BB%EF%B8%8F)
 Sep 3-6 | Week 02 | What/Who Are We Writing For? | _Read Memes to Movements (M2M),_ "Introduction" & _Twitter and Tear Gas (T&TG)_ "Preface"
-Sep 9-13 | Week 03 |What is a Community? | _Read M2M,_ "Chapter 1" & _T&TG,_ "1 A Networked Public"
+Sep 9-13 | Week 03 |What is a Community? | _Read M2M,_ "Chapter 1 The Revolution of the Cat" & _T&TG,_ "1 - A Networked Public"
+Sep 16-20 | Week 04 | Living in Social Networks | _Read M2M,_ "Chapter 2 (Including 2.1 & 2.2) All About the Feels" & _T&TG,_ "2 - Censorship and Attention" 
