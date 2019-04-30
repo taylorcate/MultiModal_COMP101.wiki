@@ -10,10 +10,10 @@
 **Office Hours:** M,TUE - 11:00 am-2:00 pm, and by appointment  
 
 ### Course Description:
-_**MultiModal COMP 101 aims to help students build on their existing digital and language literacy in order to prepare them to participate in the many discourses that make up their lives. Students will gain exposure to a number of computational methods, workflows, and concepts in addition to working through their aversion to the writing process as they compose, share, and reflect on class assignments and readings in our public GitHub repository. By engaging with the course theme, _Social Protest in Viral Networks_ through two acclaimed texts, students will develop a greater awareness of the power structures that mind their digital and IRL communities, all the while cultivating a digital identity in a safe-guarded, structured forum that facilitates positive and meaningful peer-review. Follow us as we explore what it means to be a member of a community in flux—a critical [netizen.](https://www.google.com/search?q=netizen&rlz=1C1DIEZ_enUS773US773&oq=netizen&aqs=chrome.0.69i59j0l5.1314j0j9&sourceid=chrome&ie=UTF-8)**_
+_MultiModal COMP 101 aims to help students build on their existing digital and language literacy in order to prepare them to participate in the many discourses that make up their lives. Students will gain exposure to a number of computational methods, workflows, and concepts in addition to working through their aversion to the writing process as they compose, share, and reflect on class assignments and readings in our public GitHub repository. By engaging with the course theme, _Social Protest in Viral Networks_ through two acclaimed texts, students will develop a greater awareness of the power structures that mind their digital and IRL communities, all the while cultivating a digital identity in a safe-guarded, structured forum that facilitates positive and meaningful peer-review. Follow us as we explore what it means to be a member of a community in flux—a critical [netizen.](https://www.google.com/search?q=netizen&rlz=1C1DIEZ_enUS773US773&oq=netizen&aqs=chrome.0.69i59j0l5.1314j0j9&sourceid=chrome&ie=UTF-8)_
 
 ### Learning Outcomes: 
-**Following completion of the MultiModal_COMP101 Class, students will,**
+**Following completion of the MultiModal_COMP101 Class, students will**
 - Find ease in communicating ideas through effective writing practices. 
 - Construct arguments backed by claims and evidence compiled through critical thinking and research.
 - Successfully identify many rhetorical strategies and situations. 
@@ -28,3 +28,8 @@ _**Also Available on [Amazon in the Following Formats:](https://www.amazon.com/M
 
 [Tufekci, Zeynep. _Twitter and Tear Gas: The Power and Fragility of Networked Protest._ Yale University Press, 2018.](https://www.amazon.com/Twitter-Tear-Gas-Fragility-Networked/dp/0300215126/?tag=twitterandtea-20)  
 _**Also Available as an [Open Access Document Online](https://www.twitterandteargas.org/downloads/twitter-and-tear-gas-by-zeynep-tufekci.pdf)**_
+
+**Students will also listen to a number of [WriteCast](https://shows.pippa.io/5a9f1ed472e1c6d20212187c) episodes created by Writing Instructors at Walden University.** 
+
+### Attendance and Tolerance: 
+This class depends on students **arriving on time and ready to participate.** Frequently missing class or coming unprepared will result in a failing grade for the course. **I will take attendance at the beginning of every class.** If there are circumstances outside of your control that prevent you from coming to class, I should be notified as soon as possible to avoid any unexcused absences. Students must also come to class with **open minds and ears,** willing to listen to others' perspectives as they construct their own. I expect this tolerance for others' to extend to our digital spaces as well. Should any student or contributor add content or commentary that does not comply with these standards, **it will be removed immediately and disciplinary action will be sought.**  
