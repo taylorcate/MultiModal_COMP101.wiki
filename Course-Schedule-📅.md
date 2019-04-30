@@ -21,7 +21,7 @@ Dec 9-13 | Week 16 | Finals Week | _**NO CLASS THIS WEEK! [Final Essay Due Wedne
 
 
 
-## Reading/Episode Schedule :book:
+## Reading :book:/Episode :headphones: Schedule
 
 Date | Week | Unit | Readings
 ---  | ---  | ---  | ---   
