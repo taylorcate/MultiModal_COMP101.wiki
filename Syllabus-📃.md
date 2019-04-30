@@ -40,6 +40,9 @@ _**Also Available as an [Open Access Document Online](https://www.twitterandtear
 [**Final Reflection**](https://github.com/taylorcate/MultiModal_COMP101/projects/6) **(1-2 pgs.) 15%**  
 **Participation: Attendance, Group-Work, In-Class Writing - 10%**
 
+### Grading Scale: 
+**A = 92-100; A- = 90-91; B+ = 88-89; B = 82-87; B- = 80-81; C+ = 78-79; C = 72-77;
+C- = 70-71; D = 62-69; F = below 60**
 
 
 ### Attendance and Tolerance: 
