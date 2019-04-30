@@ -22,7 +22,7 @@ Dec 9-13 | Week 16 | Finals Week | _**NO CLASS THIS WEEK! [Final Essay Due Wedne
 
 ## Reading Schedule :book:
 
-Date | Week | Unit | Topics
+Date | Week | Unit | Readings
 ---  | ---  | ---  | ---   
 Aug 26-30 | Week 01 | Git Control | _Read Class Tutorials,_ ["Working in GitHub"](https://github.com/taylorcate/MultiModal_COMP101/wiki/Working-in-GitHub-%E2%9B%85%EF%B8%8F) & ["Submitting Your Work"](https://github.com/taylorcate/MultiModal_COMP101/wiki/Assignment-Submission-Workflow-%E2%99%BB%EF%B8%8F)
 Sep 3-6 | Week 02 | What/Who Are We Writing For? | _Read Memes to Movements (M2M),_ "Introduction" & _Twitter and Tear Gas (T&TG)_ "Preface"
@@ -34,5 +34,8 @@ Oct 7-11 | Week 07 | Building on Process | _Read M2M,_ "Chapter 5 (Including 5.1
 Oct 14-18 | Week 08 | _Fall Break_ & Everything's an Argument| _Read M2M,_ "Chapter 6 (Including 6.1, 6.2, & 6.3) A Contest of Memes) & _Listen to WriteCast,_ ["Episode 51 - Using Evidence in Academic Writing"](https://player.fm/series/writecast-a-casual-conversation-for-serious-writers-2135896/using-evidence-in-academic-writing-episode-51)
 Oct 21-25 | Week 09 | The Visual Essay | _Read T&TG,_ "6 - Platforms and Algorithms" & _Listen to WriteCast,_ ["Episode 36 - Social Change and Difficult Conversations"](https://player.fm/series/writecast-a-casual-conversation-for-serious-writers-2135896/social-change-and-difficult-conversations-episode-36)
 Oct 28-Nov 1 | Week 10 | The Audio Essay/Podcast | _Read T&TG,_ "7 - Names and Connections" & _Listen to WriteCast,_ ["Episode 4 - Social Change and Scholarly Writing: Balancing Passion and Objectivity"](https://player.fm/series/writecast-a-casual-conversation-for-serious-writers-2135896/social-change-and-scholarly-writing-balancing-passion-and-objectivity-episode-4)
+Nov 4-8 | Week 11 | Effective Research | _Read T&TG,_ "8 - Signaling Power and Signaling to Power" & _Listen to WriteCast,_ ["Episode 38 - The Literature Review Matrix: What It Is, How to Use It, and How to Make It Work For You"](https://player.fm/series/writecast-a-casual-conversation-for-serious-writers-2135896/the-literature-review-matrix-what-it-is-how-to-use-it-and-how-to-make-it-work-for-you-ep-38)
+Nov 11-15 | Week 12 | Research in Action | _Read T&TG,_ "9 - Governments Strike Back" & _Listen to WriteCast,_ ["Episode 13 - 60 Minutes or 60 Seconds: Maximizing Your Time With Writing Resources"](https://player.fm/series/writecast-a-casual-conversation-for-serious-writers-2135896/ep-60-minutes-or-60-seconds-maximizing-your-time-with-writing-resources-episode-13)
+Nov 18-22 | Week 13 | Sharing Tools | _Read M2M,_ "Chapter 7 (Including 7.1 & 7.2) Fields" & _T&TG,_ "Epilogue, The Uncertain Climb"
 
 
