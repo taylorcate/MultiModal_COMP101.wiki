@@ -16,7 +16,7 @@ _MultiModal COMP 101 aims to help students build on their existing digital and l
 **After completing the MultiModal_COMP101 Class, students will**
 - Find ease in communicating ideas through effective writing practices. 
 - Construct arguments backed by claims and evidence compiled through critical thinking and research.
-- Successfully identify many rhetorical strategies and situations. 
+- Successfully identify various rhetorical strategies and situations. 
 - Understand the many uses and purposes for Git and GitHub respectively. 
 - Have an increased awareness of their place in a community of peers. 
 
