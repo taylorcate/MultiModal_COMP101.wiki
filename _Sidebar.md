@@ -1,4 +1,4 @@
-# Class Guide 🔩
+# Class Guide 📋
 
 ### [Home :house_with_garden:](https://github.com/taylorcate/MultiModal_COMP101/wiki)
 ### [Syllabus :page_with_curl:](https://github.com/taylorcate/MultiModal_COMP101/wiki/Syllabus)
