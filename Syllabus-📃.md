@@ -31,6 +31,10 @@ _**Also Available as an [Open Access Document Online](https://www.twitterandtear
 
 **Students will also listen to a number of [WriteCast](https://shows.pippa.io/5a9f1ed472e1c6d20212187c) episodes created by Writing Instructors at Walden University.** 
 
+### Readings: 
+[_See Reading/Episode Schedule for full schedule._](https://github.com/taylorcate/MultiModal_COMP101/wiki/Course-Schedule-%F0%9F%93%85#--reading--episode-schedule)
+Readings are divided by week and categorized by date to be completed. The first reading listed for that week should be completed by Monday, the second for Wednesday, and any additional readings/episodes should be completed by Friday when the Weekly Reading Responses are due. Students should come to class ready to discuss and share their thoughts on the reading assigned for that day. I recommend that students take notes on their Issues boards as they read so that they can synthesize them later in the week when they construct their reading responses. 
+
 ### Course Requirements and Grading:
 [**Weekly Reading Responses**](https://github.com/taylorcate/MultiModal_COMP101/projects/2) **(700 Words) 20%**  
 [**Meme Evolution Project & Reflection**](https://github.com/taylorcate/MultiModal_COMP101/projects/1) **(1-2 pgs.) 10%**  
@@ -78,6 +82,22 @@ The grade of F indicates that a paper is not acceptable as college-level writing
 failure to state and develop a main idea. The paper may also contain serious errors in logic, grammar,
 spelling, punctuation, documentation and sentence structure. (see [LUC Writing Program Policies](https://www.luc.edu/english/aboutthewritingprogram/universityanddepartmentpolicies/#d.en.238780) for university consequences for submitting plagiarized work.)
 
+### Academic Integrity: 
+One of the objectives of this course is to convey to students the importance of crediting their sources. Plagiarism, the undocumented use of materials from other sources, will not be tolerated. Plagiarism, representing someone else's intellectual work as your own is considered a very serious ethical offense at the University. **Any student who is caught engaging in academic dishonesty will be given a grade of F on the assignment and will be reported to the Dean of their college for possible further action such as failing the class or being suspended from Loyola University.**
+
 ### Attendance and Tolerance: 
 This class depends on students **arriving on time and ready to participate.** Frequently missing class or coming unprepared will result in a failing grade for the course. **I will take attendance at the beginning of every class.** If there are circumstances outside of your control that prevent you from coming, I should be notified as soon as possible to avoid any unexcused absences. Students must also come to class with **open minds and ears,** willing to listen to others' perspectives as they construct their own. **Derogatory, hurtful, un-evidenced, and hateful comments and actions will not be tolerated.** I expect this tolerance for others' to extend to our digital spaces as well. Should any student or contributor add content or commentary that does not comply with these standards, **it will be removed immediately and disciplinary action will be sought.**  
 
+### Device Policy: 
+In this class, we will make use of a number of devices to facilitate many modes of communication and composition. Each students' engagement with their devices will vary, however, any student using their devices during class for something other than composing, referencing, or reading class materials **will receive a zero for their participation grade that day.** 
+
+### Resources and Support: 
+English Program Office: 400 Crown Center for the Humanities  
+Writing Program Office: Loyola Hall, second floor  
+The Writing Center: 2nd Floor Information Commons (IC): http://www.luc.edu/writing/  
+This is an invaluable resource that you would be wise to take advantage of. The Writing Center is staffed with
+writing tutors who will meet with you by appointment and sometimes on a walk-in basis. Note that writing
+center tutors DO NOT proofread, check spelling, or edit. They DO help you develop your writing skills so
+that you can better revise, proofread, and edit your own work. [See the website for hours.](https://www.luc.edu/writing/aboutus/)
+
+_Students with disabilities and who require learning accommodations should contact me directly via email and I can connect you to appropriate resources._
