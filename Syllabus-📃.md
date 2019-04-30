@@ -32,7 +32,8 @@ _**Also Available as an [Open Access Document Online](https://www.twitterandtear
 **Students will also listen to a number of [WriteCast](https://shows.pippa.io/5a9f1ed472e1c6d20212187c) episodes created by Writing Instructors at Walden University.** 
 
 ### Readings: 
-[_See Reading/Episode Schedule for full schedule._](https://github.com/taylorcate/MultiModal_COMP101/wiki/Course-Schedule-%F0%9F%93%85#--reading--episode-schedule)
+[_See Reading/Episode Schedule for full schedule._](https://github.com/taylorcate/MultiModal_COMP101/wiki/Course-Schedule-%F0%9F%93%85#--reading--episode-schedule)  
+
 Readings are divided by week and categorized by date to be completed. The first reading listed for that week should be completed by Monday, the second for Wednesday, and any additional readings/episodes should be completed by Friday when the Weekly Reading Responses are due. Students should come to class ready to discuss and share their thoughts on the reading assigned for that day. I recommend that students take notes on their Issues boards as they read so that they can synthesize them later in the week when they construct their reading responses. 
 
 ### Course Requirements and Grading:
