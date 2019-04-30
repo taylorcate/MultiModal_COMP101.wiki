@@ -20,7 +20,8 @@ Dec 2-6 | Week 15 | Last Week of Classes | **Monday** - Group Progress Reports. 
 Dec 9-13 | Week 16 | Finals Week | _**NO CLASS THIS WEEK! [Final Essay Due Wednesday, Dec 11th at 11:59 pm](https://github.com/taylorcate/MultiModal_COMP101/projects/3#column-5220547)**_
 
 
-## Reading Schedule :book:
+
+## Reading/Episode Schedule :book:
 
 Date | Week | Unit | Readings
 ---  | ---  | ---  | ---   
