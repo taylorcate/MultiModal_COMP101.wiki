@@ -1,4 +1,4 @@
-# MultiModal COMP 101 - Social Protest in Viral Networks
+# MultiModal COMP 101 - :fist: _Social Protest in Viral Networks_
 **Loyola University Chicago, Fall Semester 2019**  
 **MM_COMP101: Section A - MWF 10:00-11:00 am; Crown Center, Rm. 114**  
 
