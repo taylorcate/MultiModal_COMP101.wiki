@@ -1,4 +1,4 @@
-## Assignment Schedule :card_index:
+## Class Schedule :card_index:
 
 Date | Week | Unit | Topics
 ---  | ---  | ---  | ---   
