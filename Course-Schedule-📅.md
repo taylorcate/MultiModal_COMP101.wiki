@@ -23,7 +23,7 @@ Dec 9-13 | Week 16 | Finals Week | _**NO CLASS THIS WEEK! [Final Essay Due Wedne
 
 ## :book: :headphones: Reading & Episode Schedule
 
-Date | Week | Unit | Readings
+Date | Week | Unit | Readings/Episodes
 ---  | ---  | ---  | ---   
 Aug 26-30 | Week 01 | Git Control | _Read Class Tutorials,_ ["Working in GitHub"](https://github.com/taylorcate/MultiModal_COMP101/wiki/Working-in-GitHub-%E2%9B%85%EF%B8%8F) & ["Submitting Your Work"](https://github.com/taylorcate/MultiModal_COMP101/wiki/Assignment-Submission-Workflow-%E2%99%BB%EF%B8%8F)
 Sep 3-6 | Week 02 | What/Who Are We Writing For? | _Read Memes to Movements (M2M),_ "Introduction" & _Twitter and Tear Gas (T&TG),_ "Preface"
