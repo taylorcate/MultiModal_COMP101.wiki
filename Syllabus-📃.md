@@ -10,6 +10,21 @@
 **Office Hours:** M,TUE - 11:00 am-2:00 pm, and by appointment  
 
 ### Course Description:
-MultiModal COMP 101 aims to help students build on their existing digital and language literacy in order to prepare them to participate in the many discourses that make up their lives. Students will gain exposure to a number of computational methods, workflows, and concepts in addition to working through their aversion to the writing process as they compose, share, and reflect on class assignments and readings in our public GitHub repository. By engaging with the course theme, _Social Protest in Viral Networks_ through two acclaimed texts, students will develop a greater awareness of the power structures that mind their digital and IRL communities, all the while cultivating a digital identity in a safe-guarded, structured forum that facilitates positive and meaningful peer-review. Follow us as we explore what it means to be a member of a community in flux—a critical [netizen.](https://www.google.com/search?q=netizen&rlz=1C1DIEZ_enUS773US773&oq=netizen&aqs=chrome.0.69i59j0l5.1314j0j9&sourceid=chrome&ie=UTF-8)
+_**MultiModal COMP 101 aims to help students build on their existing digital and language literacy in order to prepare them to participate in the many discourses that make up their lives. Students will gain exposure to a number of computational methods, workflows, and concepts in addition to working through their aversion to the writing process as they compose, share, and reflect on class assignments and readings in our public GitHub repository. By engaging with the course theme, _Social Protest in Viral Networks_ through two acclaimed texts, students will develop a greater awareness of the power structures that mind their digital and IRL communities, all the while cultivating a digital identity in a safe-guarded, structured forum that facilitates positive and meaningful peer-review. Follow us as we explore what it means to be a member of a community in flux—a critical [netizen.](https://www.google.com/search?q=netizen&rlz=1C1DIEZ_enUS773US773&oq=netizen&aqs=chrome.0.69i59j0l5.1314j0j9&sourceid=chrome&ie=UTF-8)**_
 
+### Learning Outcomes: 
+**Following completion of the MultiModal_COMP101 Class, students will,**
+- Find ease in communicating ideas through effective writing practices. 
+- Construct arguments backed by claims and evidence compiled through critical thinking and research.
+- Successfully identify many rhetorical strategies and situations. 
+- Understand the many uses and purposes for Git and GitHub respectively. 
+- Have an increased awareness of their place in a community of peers. 
 
+### Required Texts and Materials: 
+![Memes to Movements Cover Image, written by An Xiao Mina (2019) and Twitter and Tear Gas: The Power and Fragility of Networked Protest by Zeynep Tufekci (2018)](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/Class_Resources/Images%20and%20Memes/RequiredTexts_Readme_pic.png)  
+
+[Mina, An Xiao. _Memes to Movements: How the World's Most Viral Media is Changing Social Protest and Power._ Penguin Random House, 2019.](https://www.penguinrandomhouse.com/books/567159/memes-to-movements-by-an-xiao-mina/9780807056585/)  
+_**Also Available on [Amazon in the Following Formats:](https://www.amazon.com/Memes-Movements-Worlds-Changing-Protest-ebook/dp/B07C6H7BYH)** Hardcover, Audio Book, and Kindle eBook._
+
+[Tufekci, Zeynep. _Twitter and Tear Gas: The Power and Fragility of Networked Protest._ Yale University Press, 2018.](https://www.amazon.com/Twitter-Tear-Gas-Fragility-Networked/dp/0300215126/?tag=twitterandtea-20)  
+_**Also Available as an [Open Access Document Online](https://www.twitterandteargas.org/downloads/twitter-and-tear-gas-by-zeynep-tufekci.pdf)**_
