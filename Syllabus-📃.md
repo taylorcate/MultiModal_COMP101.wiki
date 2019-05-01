@@ -41,8 +41,8 @@ Readings are divided by week and categorized by date to be completed. The first 
 [**Meme Evolution Project & Reflection**](https://github.com/taylorcate/MultiModal_COMP101/projects/1) **(1-2 pgs.) 10%**  
 [**The Process Essay**](https://github.com/taylorcate/MultiModal_COMP101/projects/4) **(3-4 pgs.) 15%**  
 [**Annotated Bibliography**](https://github.com/taylorcate/MultiModal_COMP101/projects/5) **(about 3 pgs.) 10%**  
-[**Researched Argument - Visual/Audio Essay**](https://github.com/taylorcate/MultiModal_COMP101/projects/3) **(Length Varies) 20%**  
-[**Final Reflection**](https://github.com/taylorcate/MultiModal_COMP101/projects/6) **(1-2 pgs.) 15%**  
+[**Researched Argument - Visual/Audio Essay**](https://github.com/taylorcate/MultiModal_COMP101/projects/3) **(Length Varies) 25%**  
+[**Final Reflection**](https://github.com/taylorcate/MultiModal_COMP101/projects/6) **(1-2 pgs.) 10%**  
 **Participation: Attendance, Group-Work, In-Class Writing - 10%**
 
 ### Grading Scale: 
