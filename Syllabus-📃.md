@@ -95,7 +95,7 @@ This class depends on students **arriving on time and ready to participate.** Fr
 ### Device Policy: 
 In this class, we will make use of a number of devices to facilitate many modes of communication and composition. Each students' engagement with their devices will vary, however, any student using their devices during class for something other than composing, referencing, or reading class materials **will receive a zero for their participation grade that day.** 
 
-### Resources and Support: 
+### University Resources and Support: 
 **English Program Office: 400 Crown Center for the Humanities**    
 **Writing Program Office: Loyola Hall, second floor**  
 **[The Writing Center:](http://www.luc.edu/writing/) 2nd Floor Information Commons (IC)**  
