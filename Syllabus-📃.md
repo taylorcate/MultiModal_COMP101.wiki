@@ -10,7 +10,7 @@
 **Office Hours:** M,TUE - 11:00 am-2:00 pm, and by appointment  
 
 ### Course Description:
-_MultiModal COMP 101 aims to help students build on their existing digital and language literacy to prepare them to participate in the many discourses that make up their lives. Students will gain exposure to a number of computational methods, workflows, and concepts in addition to working through their aversion to the writing process as they compose, share, and reflect on class assignments and readings in our public GitHub repository. By engaging with the course theme, Social Protest in Viral Networks, through two acclaimed texts, students will develop a greater awareness of the power structures that govern their digital and IRL communities, all the while cultivating a digital identity in a safe-guarded, structured forum that facilitates positive and meaningful peer-review. Follow us as we explore what it means to be a member of a community in flux—a critical [netizen.](https://www.google.com/search?q=netizen&rlz=1C1DIEZ_enUS773US773&oq=netizen&aqs=chrome.0.69i59j0l5.1314j0j9&sourceid=chrome&ie=UTF-8)_
+_MultiModal COMP 101 aims to help students build on their existing digital and language literacy to prepare them to participate in the many discourses that make up their lives. In taking this course, students will gain exposure to a number of computational methods, workflows, and concepts in addition to working through any aversions they have to the writing process as they compose, share, and reflect on class assignments and readings in our public GitHub repository. By engaging with the course theme, Social Protest in Viral Networks, through two acclaimed texts, students will develop a greater awareness of the power structures that govern their digital and IRL communities, all the while cultivating a digital identity in a safe-guarded, structured forum that facilitates positive and meaningful peer-review. Follow us as we explore what it means to be a member of a community in flux—a critical [netizen.](https://www.google.com/search?q=netizen&rlz=1C1DIEZ_enUS773US773&oq=netizen&aqs=chrome.0.69i59j0l5.1314j0j9&sourceid=chrome&ie=UTF-8)_
 
 ### Learning Outcomes: 
 **After completing the MultiModal_COMP101 Class, students will**
@@ -84,13 +84,13 @@ failure to state and develop a main idea. The paper may also contain serious err
 spelling, punctuation, documentation and sentence structure. (see [LUC Writing Program Policies](https://www.luc.edu/english/aboutthewritingprogram/universityanddepartmentpolicies/#d.en.238780) for university consequences for submitting plagiarized work.)
 
 ### Late or Missing Work: 
-Students will be expected to submit all assignments on time in both the draft and final stages. **Late work will not be accepted.** If, for some reason you are unable to meet an assignment deadline, you must email me _before_ the due date and we can discuss the possibility of an alternate plan. Missing work will automatically result in a failing grade for the assignment. 
+Students are expected to submit all assignments on time in both the draft and final stages. **Late work will not be accepted.** If, for some reason you are unable to meet an assignment deadline, you must email me _before_ the due date and we can discuss the possibility of an alternate plan. Missing work will automatically result in a failing grade for the assignment. 
 
 ### Academic Integrity: 
 One of the objectives of this course is to convey to students the importance of crediting their sources. Plagiarism, the undocumented use of materials from other sources, will not be tolerated. Representing someone else's intellectual work as your own is considered a very serious ethical offense at the University. **Any student who is caught engaging in academic dishonesty will be given a grade of F on the assignment and will be reported to the Dean of their college for possible further action such as failing the class or being suspended from Loyola University.**
 
 ### Attendance and Tolerance: 
-This class depends on students **arriving on time and ready to participate.** Frequently missing class or coming unprepared will result in a failing grade for the course. **I will take attendance at the beginning of every class.** If there are circumstances outside of your control that prevent you from coming, I should be notified as soon as possible to avoid any unexcused absences. Students must also come to class with **open minds and ears,** willing to listen to others' perspectives as they construct their own. **Derogatory, hurtful, un-evidenced, and hateful comments and actions will not be tolerated.** I expect this tolerance for others' to extend to our digital spaces as well. Should any student or contributor add content or commentary that does not comply with these standards, **it will be removed immediately and disciplinary action will be sought.**  
+This class depends on students **arriving on time and ready to participate.** Frequently missing class or coming unprepared will result in a failing grade for the course. **I will take attendance at the beginning of every class.** If there are circumstances outside of your control that prevent you from coming, I should be notified as soon as possible to avoid any unexcused absences. Students must also come to class with **open minds and ears,** willing to listen to others' perspectives as they construct their own. **Derogatory, hurtful, un-evidenced, and hateful comments and actions will not be tolerated.** I expect this tolerance for others' to extend to our digital spaces as well. Should any student or contributor add content or commentary that does not comply with these standards, **it will be removed immediately and disciplinary action taken.**  
 
 ### Device Policy: 
 In this class, we will make use of a number of devices to facilitate many modes of communication and composition. Each students' engagement with their devices will vary, however, any student using their devices during class for something other than composing, referencing, or reading class materials **will receive a zero for their participation grade that day.** 
@@ -98,11 +98,9 @@ In this class, we will make use of a number of devices to facilitate many modes 
 ### Resources and Support: 
 English Program Office: 400 Crown Center for the Humanities  
 Writing Program Office: Loyola Hall, second floor  
-The Writing Center: 2nd Floor Information Commons (IC): http://www.luc.edu/writing/  
-This is an invaluable resource that you would be wise to take advantage of. The Writing Center is staffed with
-writing tutors who will meet with you by appointment and sometimes on a walk-in basis. Note that writing
-center tutors DO NOT proofread, check spelling, or edit. They DO help you develop your writing skills so
-that you can better revise, proofread, and edit your own work. [See the website for hours.](https://www.luc.edu/writing/aboutus/)
+[The Writing Center:](http://www.luc.edu/writing/) 2nd Floor Information Commons (IC)  
+The Writing Center is staffed with writing tutors who meet with students by appointment and sometimes on a walk-in basis. Note that writing center tutors DO NOT proofread, check spelling, or edit. They DO help students develop writing skills so
+that theu can better revise, proofread, and edit their work. [See the website for hours.](https://www.luc.edu/writing/aboutus/)
 
 _Students with disabilities and those that require learning accommodations should contact me directly via email and I can connect you to appropriate resources._
 
