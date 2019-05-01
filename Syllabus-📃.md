@@ -100,7 +100,7 @@ In this class, we will make use of a number of devices to facilitate many modes 
 **Writing Program Office: Loyola Hall, second floor**  
 **[The Writing Center:](http://www.luc.edu/writing/) 2nd Floor Information Commons (IC)**  
  - The Writing Center is staffed with writing tutors who meet with students by appointment and sometimes on a walk-in basis. Note that writing center tutors DO NOT proofread, check spelling, or edit. They DO help students develop writing skills so
-that theu can better revise, proofread, and edit their work. [See the website for hours.](https://www.luc.edu/writing/aboutus/)
+that they can better revise, proofread, and edit their work. [See the website for hours.](https://www.luc.edu/writing/aboutus/)
 
 _Students with disabilities and those that require learning accommodations should contact me directly via email and I can connect you to appropriate resources._
 
