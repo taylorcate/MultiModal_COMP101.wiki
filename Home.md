@@ -7,7 +7,10 @@
 **Instructor:** Ms. Taylor-Cate Brown  
 **Email:** tbrown18@luc.edu  
 **Office:** RM 019 - Cudahy Library  
-**Office Hours:** M,TUE - 11:00 am-2:00 pm, and by appointment
+**Office Hours:** M,TUE - 11:00 am-2:00 pm, and by appointment  
+
+## Course Description:
+_MultiModal COMP 101 aims to help students build on their existing digital and language literacy to prepare them to participate in the many discourses that make up their lives. In taking this course, students will gain exposure to a number of computational methods, workflows, and concepts in addition to working through any aversions they have to the writing process as they compose, share, and reflect on class assignments and readings in our public GitHub repository. By engaging with the course theme, Social Protest in Viral Networks, through two acclaimed texts, students will develop a greater awareness of the power structures that govern their digital and IRL communities, all the while cultivating a digital identity in a safe-guarded, structured forum that facilitates positive and meaningful peer-review. Follow us as we explore what it means to be a member of a community in flux—a critical [netizen.](https://www.google.com/search?q=netizen&rlz=1C1DIEZ_enUS773US773&oq=netizen&aqs=chrome.0.69i59j0l5.1314j0j9&sourceid=chrome&ie=UTF-8)_
 
 ## Required Texts: 
 ![Memes to Movements Cover Image, written by An Xiao Mina (2019) and Twitter and Tear Gas: The Power and Fragility of Networked Protest by Zeynep Tufekci (2018)](https://raw.githubusercontent.com/taylorcate/MultiModal_COMP101/master/Class_Resources/Images%20and%20Memes/RequiredTexts_Readme_pic.png)  
